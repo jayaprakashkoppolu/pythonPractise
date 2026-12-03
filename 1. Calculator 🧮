@@ -1,1 +1,23 @@
-
+while True:
+    print('Welcome user \n choose your optin \n 1: add \n 2: sub \n 3: mul \n 4: div \n 5: power ')
+    user=int(input("choose above one : "))
+    frist_value=int(input("Enter the value  : "))
+    second_value=int(input("Enter the value  : "))
+    if (user==1):
+        print('result : ',frist_value+second_value)
+        print()
+    elif(user==2):
+        print('result : ',frist_value-second_value)
+        print()
+    elif (user==3):
+        print('result : ',frist_value*second_value)
+        print()
+    elif(user==4):
+        print('result :',frist_value/second_value)
+        print()
+    elif (user==5):
+        print('result :',frist_value**second_value)
+        print()
+    else :
+        print('result : user Enter invalid details ')
+        print()
