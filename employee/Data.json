@@ -1,0 +1,27 @@
+{
+    "101": {
+        "name": "prakash",
+        "salary": 12000,
+        "role": "frontEnd devloper",
+        "companey": "google"
+    },
+    "100": {
+        "name": "bharath",
+        "salary": 1200000,
+        "role": "manager",
+        "team": 10,
+        "companey": "google"
+    },
+    "102": {
+        "name": "bharath",
+        "salary": 1200,
+        "role": "gen ai",
+        "companey": "google"
+    },
+    "103": {
+        "name": "vengalrao",
+        "salary": 120000000,
+        "role": "FDE",
+        "companey": "wipro"
+    }
+}
